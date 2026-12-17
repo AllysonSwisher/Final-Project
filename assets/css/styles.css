@@ -26,13 +26,6 @@ body{
     padding-bottom: 2rem;
     border-bottom: 2px solid rgb(19, 58, 141);
 }  
-
-.scene{
-	max-width: 760px;
-    margin: 25px auto;
-	padding: 36px;
-}
-
 .scene img{
 	display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));

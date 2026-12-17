@@ -25,21 +25,3 @@ body{
     padding-bottom: 2rem;
     border-bottom: 2px solid rgb(19, 58, 141);
 } 
-* {
-	font-family: Arial;
-	box-sizing: border-box;
-}
-
-body{
-	margin: 0;
-	line-height: 1.4;
-}
-
-body.homepage{
-	background-image: url(../img/cover.jpeg);
-	color: crimson;
-}
-
-body.homepage p a:hover{
-	color: red;
-}

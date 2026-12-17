@@ -34,7 +34,10 @@ body{
 }
 
 .scene img{
-	display: block;
+	display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    margin: 10% 4rem 0 4rem;
 	width: 100%;
 	image-position: center;
 	max-width: 600px;

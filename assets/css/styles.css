@@ -26,3 +26,17 @@ body{
     padding-bottom: 2rem;
     border-bottom: 2px solid rgb(19, 58, 141);
 }  
+
+.scene{
+	max-width: 760px;
+    margin: 25px auto;
+	padding: 36px;
+}
+
+.scene img{
+	display: block;
+	width: 100%;
+	max-width: 600px;
+	margin: 30px auto;
+	border-radius: 18px;
+}

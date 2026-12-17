@@ -11,7 +11,7 @@ body{
 }
 
 body.homepage{
-	background-color:black;
+	background-image: url(../img/cover.jpeg);
 	color: crimson;
 }
 

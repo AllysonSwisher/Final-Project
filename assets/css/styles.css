@@ -36,9 +36,8 @@ body{
 .scene img{
 	display: block;
 	width: 100%;
-	height: auto;
 	image-position: center;
-	max-width: 2000px;
+	max-width: 600px;
 	margin: 30px auto;
 	border-radius: 18px;
 }

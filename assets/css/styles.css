@@ -31,7 +31,7 @@ body{
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
     gap: 2rem;
     margin: 10% 4rem 0 4rem;
-	width: 100%;
+	width: 300%;
 	image-position: center;
 	max-width: 600px;
 	margin: 30px auto;

@@ -29,7 +29,7 @@ body{
 .scene img{
 	display: block;
 	width: 100%;
-	max-width: 800px;
+	max-width: 1000px;
 	margin: 30px auto;
 	border-radius: 18px;
 }

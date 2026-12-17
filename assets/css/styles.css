@@ -24,8 +24,7 @@ body{
 .last{
     padding-bottom: 2rem;
     border-bottom: 2px solid rgb(19, 58, 141);
-} 
-
-body.homepage p a:hover{
+}  
+body p a:hover{
 	color: pink;
 }

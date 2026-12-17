@@ -14,6 +14,17 @@ body{
     background-position: center;
     background-size: cover;
 }
+body1{
+    margin: 1rem;
+    background-color: black;
+    color: ghostwhite;
+    font-size: 2rem;
+    overflow: hidden;
+    background-image: url(../img/calender.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
 .grid-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
